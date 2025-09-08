@@ -1,0 +1,91 @@
+/* General body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    margin: 0;
+    padding: 0;
+}
+
+/* Logo */
+.logo img {
+    height: 70px;
+    margin: 15px;
+}
+
+/* FAQ container */
+.faq-container {
+    margin: 50px auto;
+    max-width: 900px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* FAQ title */
+.faq-title {
+    text-align: center;
+    margin-bottom: 25px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Accordion customization */
+.accordion-button {
+    font-weight: bold;
+}
+
+.accordion-button:not(.collapsed) {
+    color: #fff;
+    background-color: #007bff;
+}
+
+.accordion-body {
+    background: #f1f1f1;
+}
+
+/* ----------------- Responsive Media Queries ----------------- */
+
+/* Tablets (portrait and landscape) */
+@media (max-width: 992px) {
+    .logo img {
+        height: 60px;
+        margin: 10px;
+    }
+
+    .faq-container {
+        margin: 30px 15px;
+        padding: 15px;
+    }
+
+    .faq-title {
+        font-size: 1.5rem;
+    }
+}
+
+/* Mobile (landscape & portrait) */
+@media (max-width: 576px) {
+    .logo img {
+        height: 50px;
+        margin: 8px;
+    }
+
+    .faq-container {
+        margin: 20px 10px;
+        padding: 12px;
+        border-radius: 8px;
+    }
+
+    .faq-title {
+        font-size: 1.2rem;
+    }
+
+    .accordion-button {
+        font-size: 0.9rem;
+        padding: 10px;
+    }
+
+    .accordion-body {
+        font-size: 0.9rem;
+    }
+}
